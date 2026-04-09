@@ -1,0 +1,21 @@
+{
+  "name": "marcus-skendarian-realestate",
+  "short_name": "Marcus Skenderian",
+  "description": "Real estate listings in Laguna Beach, CA",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#16162e",
+  "background_color": "#0f0f0f",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
