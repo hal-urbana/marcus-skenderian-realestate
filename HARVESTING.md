@@ -1,4 +1,4 @@
-# Marcus Skenderian Real Estate — Harvesting Guide
+# Marcus Skendarian Real Estate — Harvesting Guide
 
 This document provides comprehensive instructions for harvesting property listings from multiple real estate sources.
 

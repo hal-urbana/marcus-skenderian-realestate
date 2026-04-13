@@ -170,10 +170,10 @@ export default function LagunaGuide() {
           </div>
         )}
 
-        {/* Marcus Skenderian Signature */}
+        {/* Marcus Skendarian Signature */}
         <div className="text-center mt-12 pt-8 border-t border-white/10">
           <p className="text-white/50 text-sm">
-            Real estate guidance from <span className="text-[#E63946] font-semibold">Marcus Skenderian</span>
+            Real estate guidance from <span className="text-[#E63946] font-semibold">Marcus Skendarian</span>
           </p>
           <p className="text-white/30 text-xs mt-2">
             Your trusted local resource for Laguna Beach real estate

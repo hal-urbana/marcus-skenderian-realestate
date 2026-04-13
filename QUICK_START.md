@@ -1,4 +1,4 @@
-# Marcus Skenderian Real Estate — Quick Start
+# Marcus Skendarian Real Estate — Quick Start
 
 ## Getting Started in 3 Minutes
 

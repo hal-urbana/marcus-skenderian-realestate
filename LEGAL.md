@@ -1,4 +1,4 @@
-# Marcus Skenderian Real Estate Legal & Compliance Notice
+# Marcus Skendarian Real Estate Legal & Compliance Notice
 
 ## Data Attribution
 
@@ -74,7 +74,7 @@ This platform operates under the principle of fair use as it:
 
 If you are a property data rights holder and believe content on this platform infringes your rights, please contact:
 
-**Marcus Skenderian Real Estate Legal**
+**Marcus Skendarian Real Estate Legal**
 hal@usmlabs.com
 
 Include the infringing content URL, your rights ownership information, and your contact details. We will respond within 5 business days.
@@ -89,9 +89,9 @@ This platform collects minimal user data:
 
 ## Disclaimer
 
-Marcus Skenderian Real Estate is a property discovery platform and is not a licensed real estate broker or agent. All transactions must be conducted through a licensed real estate professional. This platform provides a visual discovery interface only for exploring Laguna Beach, California real estate.
+Marcus Skendarian Real Estate is a property discovery platform and is not a licensed real estate broker or agent. All transactions must be conducted through a licensed real estate professional. This platform provides a visual discovery interface only for exploring Laguna Beach, California real estate.
 
 ---
 
 *Last updated: March 2026*
-*Marcus Skenderian Real Estate — "Finding Your Dream Home in Laguna Beach"*
+*Marcus Skendarian Real Estate — "Finding Your Dream Home in Laguna Beach"*

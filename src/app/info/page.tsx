@@ -225,7 +225,7 @@ export default function InfoPage() {
               </div>
               <div>
                 <span className="text-white font-black text-xl">Marcus</span>
-                <span className="text-white font-bold ml-1">Skenderian</span>
+                <span className="text-white font-bold ml-1">Skendarian</span>
               </div>
             </div>
             <div className="flex gap-4">
@@ -280,7 +280,7 @@ export default function InfoPage() {
             </span>
           </div>
           <p className="text-white/40 text-xs">
-            © 2026 Marcus Skenderian. All rights reserved.
+            © 2026 Marcus Skendarian. All rights reserved.
           </p>
         </div>
       </footer>

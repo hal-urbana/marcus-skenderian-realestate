@@ -1,11 +1,11 @@
-# Recent Updates — Marcus Skenderian Real Estate
+# Recent Updates — Marcus Skendarian Real Estate
 
 ## Completed Updates
 
 ### 1. **Branding Enhancements**
    - **Logo Component**: Updated `src/components/Logo.tsx` to match the website branding
      - Now uses `font-serif` for a sophisticated, elegant look
-     - Shows full name: "Marcus Skenderian Real Estate"
+     - Shows full name: "Marcus Skendarian Real Estate"
      - No diamond/star icon (matches live website)
      - Configurable size classes (sm, md, lg)
      - Supports link mode and subtitle display
@@ -105,4 +105,4 @@ npm run harvest:scrape
 
 ---
 
-_These updates align the application with the Marcus Skenderian Real Estate website branding and make the harvester functionality easier to use._
+_These updates align the application with the Marcus Skendarian Real Estate website branding and make the harvester functionality easier to use._

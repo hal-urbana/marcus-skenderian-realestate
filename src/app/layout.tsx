@@ -5,9 +5,9 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Marcus Skenderian - Laguna Beach Real Estate",
+  title: "Marcus Skendarian - Laguna Beach Real Estate",
   description:
-    "Explore luxury real estate in Laguna Beach, California with Marcus Skenderian. Browse homes for sale, get market insights, and find your dream home.",
+    "Explore luxury real estate in Laguna Beach, California with Marcus Skendarian. Browse homes for sale, get market insights, and find your dream home.",
   keywords: [
     "laguna beach real estate",
     "california luxury homes",
@@ -17,19 +17,19 @@ export const metadata: Metadata = {
     "lagoon real estate",
     "orange county homes",
   ],
-  authors: [{ name: "Marcus Skenderian", url: "https://www.compass.com" }],
-  creator: "Marcus Skenderian",
+  authors: [{ name: "Marcus Skendarian", url: "https://www.compass.com" }],
+  creator: "Marcus Skendarian",
   openGraph: {
-    title: "Marcus Skenderian - Laguna Beach Real Estate",
+    title: "Marcus Skendarian - Laguna Beach Real Estate",
     description:
-      "Discover luxury real estate in Laguna Beach, California with Marcus Skenderian",
-    siteName: "Marcus Skenderian Real Estate",
+      "Discover luxury real estate in Laguna Beach, California with Marcus Skendarian",
+    siteName: "Marcus Skendarian Real Estate",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Marcus Skenderian - Laguna Beach Real Estate",
+    title: "Marcus Skendarian - Laguna Beach Real Estate",
     description:
       "Explore luxury California real estate in Laguna Beach",
   },

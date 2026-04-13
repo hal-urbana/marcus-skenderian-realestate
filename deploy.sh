@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Starting Marcus Skenderian Real Estate..."
+echo "🚀 Starting Marcus Skendarian Real Estate..."
 
 # Start API server in background
 echo "📦 Starting API server on port 3001..."

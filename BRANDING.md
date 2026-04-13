@@ -1,14 +1,14 @@
-# Marcus Skenderian Real Estate - Rebranding Documentation
+# Marcus Skendarian Real Estate - Rebranding Documentation
 
 ## Overview
 
-This document describes the rebranding of the property browsing application from "VroomBrick" to "Marcus Skenderian Real Estate" for Laguna Beach, California market.
+This document describes the rebranding of the property browsing application from "VroomBrick" to "Marcus Skendarian Real Estate" for Laguna Beach, California market.
 
 ## Branding Changes
 
 ### Company Information
 - **Previous Name**: VroomBrick
-- **New Company Name**: Marcus Skenderian Real Estate
+- **New Company Name**: Marcus Skendarian Real Estate
 - **Market**: Laguna Beach, California
 - **Website**: [Compass Profile](https://www.compass.com/realestate/agent/marcus-skendarian/laguna-beach/ca/)
 
@@ -30,15 +30,15 @@ This document describes the rebranding of the property browsing application from
 
 ### Core Application Files
 1. **src/app/page.tsx** (Main browsing experience)
-   - Updated title from "VroomBrick" to "Marcus Skenderian"
+   - Updated title from "VroomBrick" to "Marcus Skendarian"
    - Changed loading text to "Loading Laguna Beach properties"
-   - Updated brand colors to match Marcus Skenderian brand
+   - Updated brand colors to match Marcus Skendarian brand
    - Added logo with brand identity
    - Updated source badges to include "Compass" with matching blue color
    - Maintained TikTok-style vertical scroll UI
 
 2. **src/app/layout.tsx** (Root layout)
-   - Updated metadata with Marcus Skenderian branding
+   - Updated metadata with Marcus Skendarian branding
    - Changed title and description to reflect Laguna Beach real estate
    - Added specific metadata for search engines
 
@@ -83,9 +83,9 @@ This document describes the rebranding of the property browsing application from
 - Animated interactions (heart pulse, like/dislike)
 
 ### Rebranded Features
-- **User Interface**: All brand elements updated to Marcus Skenderian identity
+- **User Interface**: All brand elements updated to Marcus Skendarian identity
 - **Loading States**: Explicitly mentions "Laguna Beach" in loading text
-- **Filter Bar**: Displays full company name "Marcus Skenderian"
+- **Filter Bar**: Displays full company name "Marcus Skendarian"
 - **Status Pill**: Shows current user's email prefix
 - **Exit Points**: Links to /info page with local information
 - **End of Feed**: Displays brand and user stats
@@ -166,7 +166,7 @@ npm start
 
 ## Future Enhancements
 
-Potential additions to enhance the Marcus Skenderian brand:
+Potential additions to enhance the Marcus Skendarian brand:
 
 1. **User Profile Page**
    - View saved favorites
@@ -195,7 +195,7 @@ Potential additions to enhance the Marcus Skenderian brand:
 
 ## Copyright
 
-© 2026 Marcus Skenderian. All rights reserved.
+© 2026 Marcus Skendarian. All rights reserved.
 
 ---
 

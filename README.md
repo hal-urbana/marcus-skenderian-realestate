@@ -1,8 +1,8 @@
-# Marcus Skenderian Real Estate — Property Browsing Platform
+# Marcus Skendarian Real Estate — Property Browsing Platform
 
 > **Find Your Dream Home in Laguna Beach, One Swipe at a Time**
 
-Marcus Skenderian Real Estate is a TikTok-style property browsing application for the **Laguna Beach, California** luxury market. Users swipe through full-screen property cards, like or dislike homes, and receive a personalized feed based on their visual preferences. The platform features an immersive dark-mode interface with bold typography, designed for high-end real estate in one of California's most desirable coastal communities.
+Marcus Skendarian Real Estate is a TikTok-style property browsing application for the **Laguna Beach, California** luxury market. Users swipe through full-screen property cards, like or dislike homes, and receive a personalized feed based on their visual preferences. The platform features an immersive dark-mode interface with bold typography, designed for high-end real estate in one of California's most desirable coastal communities.
 
 ---
 
@@ -64,7 +64,7 @@ VroomBrick delivers a mobile-first, immersive property browsing experience:
 ┌──────────────────────────┴──────────────────────────────────────┐
 │                   Python Harvester                               │
 │   Reads sample_listings.json · Optional live scraping           │
-│   Normalises & upserts 54+ Laguna Beach listings               │
+│   Normalises & upserts 54+ Hampton Roads listings               │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -108,7 +108,7 @@ vroombrick/
 ├── harvester/
 │   ├── harvester.py             # Python data harvester & seeder
 │   ├── requirements.txt         # Python dependencies
-│   └── sample_listings.json    # 54 Laguna Beach property listings
+│   └── sample_listings.json    # 54 Hampton Roads property listings
 │
 ├── src/
 │   ├── app/
@@ -202,7 +202,7 @@ If using the bundled binary (playVM setup):
 **Step 2 — Seed property listings**
 
 ```bash
-# Load the 54 sample Laguna Beach listings into MongoDB
+# Load the 54 sample Hampton Roads listings into MongoDB
 harvester/.venv/bin/python3 harvester/harvester.py
 
 # Optional: also run live scraping
@@ -247,7 +247,7 @@ The Python harvester (`harvester/harvester.py`) populates MongoDB with property 
 
 ### Sample Data
 
-`harvester/sample_listings.json` contains **54 curated Laguna Beach listings** covering:
+`harvester/sample_listings.json` contains **54 curated Hampton Roads listings** covering:
 
 | City | For Sale | For Rent |
 |------|---------|---------|
@@ -271,7 +271,7 @@ All listings identify their source platform:
 | **Zillow** | Public listing aggregator |
 | **Redfin** | MLS-backed brokerage listings |
 | **Homes.com** | National listing portal |
-| **HAR** | Laguna Beach MLS feed |
+| **HAR** | Hampton Roads MLS feed |
 
 ### Running the Harvester
 
@@ -432,7 +432,7 @@ The dashboard provides:
 |---------|-------------|
 | **Stats Overview** | Total listings, active users, likes, and views at a glance |
 | **Listings by Source** | Bar chart showing how many listings came from each data source |
-| **Listings by City** | Distribution of properties across Laguna Beach cities |
+| **Listings by City** | Distribution of properties across Hampton Roads cities |
 | **Top Listings** | Sorted by engagement (likes + views) |
 | **User Management** | View all accounts, change roles (user ↔ admin), deactivate accounts |
 | **Recent Activity** | Latest registered users and their last active timestamp |

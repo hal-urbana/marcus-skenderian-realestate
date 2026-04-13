@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Marcus Skenderian Real Estate Harvester
+Marcus Skendarian Real Estate Harvester
 Fetches Laguna Beach, CA property listings for sale and rent, and stores in MongoDB.
 
 LEGAL NOTICE:
@@ -478,7 +478,7 @@ def main():
     import argparse
 
     parser = argparse.ArgumentParser(
-        description="Marcus Skenderian Harvester — seeds Laguna Beach listings into MongoDB"
+        description="Marcus Skendarian Harvester — seeds Laguna Beach listings into MongoDB"
     )
     parser.add_argument(
         "--scrape",
@@ -504,7 +504,7 @@ def main():
         MONGODB_URI = args.mongo
 
     log.info("=" * 60)
-    log.info("Marcus Skenderian Harvester — Laguna Beach Market")
+    log.info("Marcus Skendarian Harvester — Laguna Beach Market")
     log.info("MongoDB: %s", MONGODB_URI)
     log.info("Scraping enabled: %s", args.scrape)
     log.info("=" * 60)
